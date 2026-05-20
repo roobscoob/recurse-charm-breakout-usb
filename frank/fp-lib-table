@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "pawprint") (type "KiCad") (uri "${KIPRJMOD}/pawprint.pretty") (options "") (descr ""))
+)
